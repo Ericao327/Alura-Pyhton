@@ -100,6 +100,4 @@ Formato da resposta (resumido):
 
 O nome deve ser igual ao que vem da API de origem. `McDonald’s` e `Wendy’s` usam o apóstrofo tipográfico (`’`), e não o simples (`'`).
 
-## 👨‍💻 Autor
 
-[Ericao327](https://github.com/Ericao327)
